@@ -55,4 +55,6 @@ html,body,*{scrollbar-width:none;-ms-overflow-style:none}html::-webkit-scrollbar
 .detail-sentence-list article .phrase-audio{top:17px;right:18px}
 .detail-word-card{padding-right:52px}.detail-word-card .audio-btn{top:10px;right:9px}.detail-word-card .detail-word-favorite{position:absolute;top:44px;right:9px}
 .hanzi-detail-actions{display:flex;align-items:center;gap:8px}.hanzi-detail-actions .favorite{margin-left:0}
+.phrase{display:block;padding-right:22px}.phrase-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}.phrase-actions{display:flex;flex-direction:row;align-items:center;gap:8px}.phrase-actions .phrase-audio,.phrase-actions .phrase-favorite{position:static;top:auto;right:auto}.phrase-body{width:100%}.phrase-sentence-actions>p{padding-right:0}
+@media(max-width:700px){.phrase{padding:17px}.phrase-header{margin-bottom:10px}}
 .flash-phrase-front strong{max-width:100%;font-size:clamp(34px,5vw,72px);line-height:1.15;overflow-wrap:anywhere;word-break:break-word}
